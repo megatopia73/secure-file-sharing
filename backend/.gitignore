@@ -1,0 +1,21 @@
+# Maven
+target/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Sensitive config
+application-prod.properties
+application-secret.properties
+
+# Uploads folder (don't commit actual files)
+uploads/
+
+# OS
+.DS_Store
+Thumbs.db
